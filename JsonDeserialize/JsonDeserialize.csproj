@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <Authors>HarveyZhu</Authors>
+    <Description>Deserialize a nested JSON.NET JObject to a Dictionary&lt;string, object&gt;</Description>
+    <PackageProjectUrl>https://github.com/harvey-zhu-mel/JsonDeserialize</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/harvey-zhu-mel/JsonDeserialize</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+  </ItemGroup>
+
+</Project>
